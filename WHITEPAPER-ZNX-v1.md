@@ -1,9 +1,9 @@
 # ZNX — Whitepaper v1
 
-**Proyecto:** Zend X Chain  
-**Token nativo:** ZNX  
-**Versión:** 1.0 — borrador técnico  
-**Fecha:** 15 de agosto de 2026  
+**Proyecto:** Zend X Chain
+**Token nativo:** ZNX
+**Versión:** 1.0 — borrador técnico
+**Fecha:** 15 de agosto de 2026
 **Estado:** documento de trabajo; no constituye todavía una publicación oficial de mainnet ni una oferta de activos
 
 ## Aviso importante
@@ -553,17 +553,17 @@ La matriz no convierte a una persona o área en garante de resultados financiero
 
 ## Anexo X — Glosario
 
-**Address:** representación codificada de una clave pública o destino de fondos.  
-**Block:** conjunto de transacciones y encabezado aceptado por las reglas de consenso.  
-**Coinbase:** transacción especial que asigna subsidio y comisiones al productor del bloque.  
-**Devnet:** red de desarrollo sin valor económico y separada de mainnet.  
-**Genesis:** configuración y bloque inicial de una red.  
-**Halving:** reducción periódica del subsidio de minería.  
-**Mainnet:** red destinada a operar con fondos y condiciones económicas reales.  
-**Mempool:** conjunto local de transacciones pendientes de inclusión.  
-**Premine:** asignación directa incluida en el génesis, separada de la emisión minera.  
-**PoW:** Prueba de Trabajo, mecanismo que selecciona productores mediante capacidad de cómputo.  
-**UTXO:** salida no gastada que representa fondos disponibles para una transacción posterior.  
-**Reorg:** reorganización de la cadena cuando otra rama obtiene preferencia por trabajo acumulado.  
-**RPC:** interfaz de consulta o envío de operaciones al nodo.  
+**Address:** representación codificada de una clave pública o destino de fondos.
+**Block:** conjunto de transacciones y encabezado aceptado por las reglas de consenso.
+**Coinbase:** transacción especial que asigna subsidio y comisiones al productor del bloque.
+**Devnet:** red de desarrollo sin valor económico y separada de mainnet.
+**Genesis:** configuración y bloque inicial de una red.
+**Halving:** reducción periódica del subsidio de minería.
+**Mainnet:** red destinada a operar con fondos y condiciones económicas reales.
+**Mempool:** conjunto local de transacciones pendientes de inclusión.
+**Premine:** asignación directa incluida en el génesis, separada de la emisión minera.
+**PoW:** Prueba de Trabajo, mecanismo que selecciona productores mediante capacidad de cómputo.
+**UTXO:** salida no gastada que representa fondos disponibles para una transacción posterior.
+**Reorg:** reorganización de la cadena cuando otra rama obtiene preferencia por trabajo acumulado.
+**RPC:** interfaz de consulta o envío de operaciones al nodo.
 **CID:** identificador de contenido utilizado por IPFS para referenciar datos por su hash.
